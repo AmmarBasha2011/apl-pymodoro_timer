@@ -1,20 +1,20 @@
 {
-  "name": "pymodoro_timer",
-  "package": "pymodoro-timer",
-  "version": "1.0.0",
-  "title": "مكتبة pymodoro_timer — مكتبة pomodoro للغة APL للغة APL",
-  "description": "مكتبة pomodoro للغة APL. كلمات عربية للغة APL تلف حزمة pomodoro.",
-  "entry": "pymodoro_timer_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pymodoro-timer"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pymodoro_timer"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pymodoro_timer"
+ "name": "pymodoro_timer",
+ "package": "pymodoro-timer",
+ "version": "1.0.0",
+ "title": "مكتبة pymodoro_timer للغة APL",
+ "description": "مكتبة pomodoro للغة APL. كلمات عربية للغة APL تلف حزمة pomodoro.",
+ "entry": "pymodoro_timer_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pymodoro-timer"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pymodoro_timer"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pymodoro_timer"
 }
